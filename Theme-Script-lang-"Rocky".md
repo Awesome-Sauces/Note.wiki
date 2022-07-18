@@ -2,14 +2,14 @@ This is a interpreted programming language that I'm making and going to utilize 
 
 ```
 note.Background("BLACK");
-editor = note.NewTheme("Note Dark");
+editor = NewTheme("Note Dark");
 editor.NewKeyword(Extension: ".py", KeyWord: "for", Color: "BLUE");
 editor.NewKeyword(Extension: ".py", KeyWord: "while", Color: "#383CC1");
 ```
 Here is another example:
 ```
 note.Background("BLACK");
-editor = note.NewTheme("Note Dark");
+editor = NewTheme("Note Dark");
     
 list $keywords = ["for", "while", "def"]
 
