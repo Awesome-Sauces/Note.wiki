@@ -11,10 +11,18 @@ Here is another example:
 ### NoteDark.rocky
 ```
 Background("BLACK");
-    
-list $keywords = ["for", "while", "def"]
+
+struct keyword{
+    string Extension
+    string KeyWord
+    string Color
+};
+
+list $keywords = [keyword(".py", "for", "#38CC1"), keyword(".py", "while", "#38CC1"), keyword(".py", "def", "#38CC1")]
 
 loop ($keywords){
-    NewKeyword(Extension: ".py", KeyWord: $keywords[$loop], Color: "#383CC1");
-}
+    NewKeyword(keywords[$loop]);
+};
+
+
 ```
