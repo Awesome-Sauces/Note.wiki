@@ -1,14 +1,14 @@
 This is a interpreted programming language that I'm making and going to utilize to make themes on note, heres an example of how you would write a simple theme with rocky.
 
 ```
-note.Background("BLACK");
+Background("BLACK");
 editor = NewTheme("Note Dark");
 editor.NewKeyword(Extension: ".py", KeyWord: "for", Color: "BLUE");
 editor.NewKeyword(Extension: ".py", KeyWord: "while", Color: "#383CC1");
 ```
 Here is another example:
 ```
-note.Background("BLACK");
+Background("BLACK");
 editor = NewTheme("Note Dark");
     
 list $keywords = ["for", "while", "def"]
