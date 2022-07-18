@@ -3,8 +3,8 @@ This is a interpreted programming language that I'm making and going to utilize 
 ### NoteDark.rocky
 ```
 Background("BLACK");
-editor.NewKeyword(Extension: ".py", KeyWord: "for", Color: "BLUE");
-editor.NewKeyword(Extension: ".py", KeyWord: "while", Color: "#383CC1");
+NewKeyword(Extension: ".py", KeyWord: "for", Color: "BLUE");
+NewKeyword(Extension: ".py", KeyWord: "while", Color: "#383CC1");
 ```
 Here is another example:
 
